@@ -1,0 +1,115 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Job Board</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6fb;
+      color: #222;
+    }
+
+    header {
+      background: #172554;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 16px;
+    }
+
+    h2 {
+      color: #172554;
+      margin-top: 30px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      margin: 15px 0;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 6px #00000008;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 9px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .remove-btn {
+      background: #dc2626;
+    }
+
+    .remove-btn:hover {
+      background: #b91c1c;
+    }
+
+    .section-count {
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Internship Job Board</h1>
+    <p>Find and save your next opportunity</p>
+  </header>
+
+  <main>
+    <h2>Explore Jobs</h2>
+    <input
+      id="search"
+      type="text"
+      placeholder="Search by title, company or location..."
+    >
+
+    <p id="job-count" class="section-count"></p>
+    <ul id="jobs"></ul>
+
+    <h2>Saved Jobs</h2>
+    <p id="saved-count" class="section-count"></p>
+    <ul id="saved-jobs"></ul>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
